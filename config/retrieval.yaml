@@ -1,0 +1,26 @@
+# P0 retrieval defaults from SPEC v9.0 Final §3–5.
+embedding:
+  model_id: BAAI/bge-m3
+  revision: 5617a9f61b028005a4858fdac845db406aefb181
+  license: MIT
+  dense_dimension: 1024
+  distance: cosine
+  sparse: true
+  local_model_path_env: DOCUVERSE_BGE_M3_PATH
+  allow_remote_download: false
+  offline_environment:
+    HF_HUB_OFFLINE: "1"
+    TRANSFORMERS_OFFLINE: "1"
+collections:
+  regulatory: regulatory_chunks
+  approved_knowledge: approved_knowledge
+qdrant:
+  server_version: 1.13.6
+  client_version: 1.13.3
+search:
+  dense_prefetch_limit: 20
+  sparse_prefetch_limit: 20
+  fusion: rrf
+  final_limit: 8
+  max_queries_per_round: 3
+  max_rounds_per_turn: 2

@@ -1,0 +1,11 @@
+# Synthetic fixture metadata mapping; production values require audited local corpus.
+fields:
+  doc_id: required
+  title: required
+  department: nullable
+  process: nullable
+  version: nullable
+  effective_date: nullable
+locators:
+  paragraph: "paragraph:{body_paragraph_index}"
+  table_cell: "table:{table_index}/row:{row_index}/cell:{cell_index}/paragraph:{paragraph_index}"

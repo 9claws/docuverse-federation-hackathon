@@ -34,6 +34,18 @@ PYTHONPATH=src:. .venv/bin/python -m streamlit run demo/streamlit_app.py \
 
 Демо создаёт вымышленные данные при запуске. Проверка этих сценариев покрывает взаимодействие приложения, поиска и публичного интерфейса. Свободные вопросы за пределами сценариев могут получить отказ. Для установки нужны колёса официального PyPI. Во время работы модели и поиск используют локальные компоненты.
 
+## Архитектура и результаты
+
+- [Архитектура и агентный конвейер](docs/ARCHITECTURE.md)
+- [Сравнительный бенчмарк](docs/BENCHMARK.md)
+- [Экономика решения](docs/ECONOMICS.md)
+
+![Архитектура DocuVerse Federation](docs/assets/architecture.png)
+
+![Сводное качество ответов](docs/assets/quality.png)
+
+![Задержка ответов](docs/assets/latency.png)
+
 ## Проверка поставки
 
 ```bash
@@ -41,7 +53,6 @@ sha256sum -c MANIFEST.sha256
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. .venv/bin/python -m pytest -q -p no:cacheprovider
 ```
 
-- [Архитектура](docs/ARCHITECTURE.md)
 - [Зависимости и запуск штатного стенда](docs/RUNTIME.md)
 - [Сторонние компоненты и лицензии](docs/THIRD_PARTY.md)
 - [Предварительные наработки](docs/PREEXISTING_WORK.md)
